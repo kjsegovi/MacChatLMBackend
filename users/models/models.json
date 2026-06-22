@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "Gemma4",
+      "name": "Gemma4",
+      "provider": "llamacpp",
+      "base_url": "http://localhost-1.tail9db564.ts.net:8080/v1",
+      "model": "Gemma4",
+      "auth": "none",
+      "enabled": true,
+      "api-style": "openai-response",
+      "capabilities": {
+        "tools": true,
+        "vision": true,
+        "streaming": true,
+        "reasoning": {
+          "supported": true,
+          "levels": ["off", "low", "medium", "high"],
+          "default": "medium"
+        }
+      },
+      "limits": {
+        "max_tokens": 200000
+      },
+      "routing": {
+        "tags": ["coding", "reasoning", "local", "tools"],
+        "priority": 100
+      }
+    }
+  ],
+  "default": "auto"
+}

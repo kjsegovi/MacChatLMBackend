@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/cmake_install.cmake",
+		"/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/_deps/nlohmann_json-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,20 @@
+# CMake / build
+build/
+_deps/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE / cache
+.cache/
+.idea/
+.cursor/
+
+# Secrets
+.env
+
+# MacOS
+.DS_Store
+

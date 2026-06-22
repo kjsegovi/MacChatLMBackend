@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build",
+  "command": "/usr/bin/c++  -I/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src/include  -arch arm64 -o CMakeFiles/MacChatLM.dir/main.cpp.o -c /Users/kjsegovi/Documents/MacChatLM/MacChatBackend/main.cpp",
+  "file": "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/main.cpp",
+  "output": "CMakeFiles/MacChatLM.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build",
+  "command": "/usr/bin/c++  -I/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src/include  -arch arm64 -o CMakeFiles/MacChatLM.dir/models/llm_calls.cpp.o -c /Users/kjsegovi/Documents/MacChatLM/MacChatBackend/models/llm_calls.cpp",
+  "file": "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/models/llm_calls.cpp",
+  "output": "CMakeFiles/MacChatLM.dir/models/llm_calls.cpp.o"
+}
+]

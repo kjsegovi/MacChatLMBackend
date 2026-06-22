@@ -1,0 +1,5 @@
+/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/CMakeFiles/MacChatLM.dir
+/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/CMakeFiles/edit_cache.dir
+/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/CMakeFiles/rebuild_cache.dir
+/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/_deps/nlohmann_json-build/CMakeFiles/edit_cache.dir
+/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/_deps/nlohmann_json-build/CMakeFiles/rebuild_cache.dir
