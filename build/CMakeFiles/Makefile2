@@ -54,10 +54,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatLM/MacChatBackend
+CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatBackend
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build
+CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatBackend/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -107,14 +107,14 @@ _deps/nlohmann_json-build/clean:
 CMakeFiles/MacChatLM.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles --progress-num=1,2,3 "Built target MacChatLM"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target MacChatLM"
 .PHONY : CMakeFiles/MacChatLM.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/MacChatLM.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/MacChatLM.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles 0
 .PHONY : CMakeFiles/MacChatLM.dir/rule
 
 # Convenience name for target.
@@ -124,7 +124,7 @@ MacChatLM: CMakeFiles/MacChatLM.dir/rule
 # codegen rule for target.
 CMakeFiles/MacChatLM.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target MacChatLM"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Finished codegen for target MacChatLM"
 .PHONY : CMakeFiles/MacChatLM.dir/codegen
 
 # clean rule for target.

@@ -3,11 +3,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-if(EXISTS "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt" AND EXISTS "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt" AND
-  "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt")
+if(EXISTS "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt" AND EXISTS "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt" AND
+  "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt")
   message(VERBOSE
     "Avoiding repeated git clone, stamp file is up to date: "
-    "'/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt'"
+    "'/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt'"
   )
   return()
 endif()
@@ -22,12 +22,12 @@ else()
 endif()
 
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src"
+  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to remove directory: '/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src'")
+  message(FATAL_ERROR "Failed to remove directory: '/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src'")
 endif()
 
 # try the clone 3 times in case there is an odd git clone issue
@@ -37,7 +37,7 @@ while(error_code AND number_of_tries LESS 3)
   execute_process(
     COMMAND "/usr/bin/git"
             clone --no-checkout --config "advice.detachedHead=false" "https://github.com/nlohmann/json.git" "nlohmann_json-src"
-    WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps"
+    WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatBackend/build/_deps"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
@@ -53,7 +53,7 @@ endif()
 execute_process(
   COMMAND "/usr/bin/git"
           checkout "v3.11.3" --
-  WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src"
+  WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
@@ -66,22 +66,22 @@ if(init_submodules)
   execute_process(
     COMMAND "/usr/bin/git" 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src"
+    WORKING_DIRECTORY "/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to update submodules in: '/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src'")
+  message(FATAL_ERROR "Failed to update submodules in: '/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src'")
 endif()
 
 # Complete success, update the script-last-run stamp file:
 #
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E copy "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt" "/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt"
+  COMMAND ${CMAKE_COMMAND} -E copy "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitinfo.txt" "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt'")
+  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-stamp/nlohmann_json/nlohmann_json-gitclone-lastrun.txt'")
 endif()

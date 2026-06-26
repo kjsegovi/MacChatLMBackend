@@ -3,9 +3,9 @@
 # No other meaning or use of this file is supported.
 
 method=git
-command=/opt/homebrew/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-tmp/nlohmann_json/nlohmann_json-gitclone.cmake
-source_dir=/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps/nlohmann_json-src
-work_dir=/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/_deps
+command=/opt/homebrew/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-tmp/nlohmann_json/nlohmann_json-gitclone.cmake
+source_dir=/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src
+work_dir=/Users/kjsegovi/Documents/MacChatBackend/build/_deps
 repository=https://github.com/nlohmann/json.git
 remote=origin
 init_submodules=TRUE

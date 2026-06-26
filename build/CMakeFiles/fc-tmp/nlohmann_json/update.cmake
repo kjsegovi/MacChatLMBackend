@@ -4,6 +4,6 @@ message(VERBOSE "Executing update step for nlohmann_json")
 
 block(SCOPE_FOR VARIABLES)
 
-include("/Users/kjsegovi/Documents/MacChatLM/MacChatBackend/build/CMakeFiles/fc-tmp/nlohmann_json/nlohmann_json-gitupdate.cmake")
+include("/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/fc-tmp/nlohmann_json/nlohmann_json-gitupdate.cmake")
 
 endblock()
