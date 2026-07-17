@@ -10,11 +10,11 @@ compile_commands.json
 # IDE / cache
 .cache/
 .idea/
+.vscode/
 .cursor/
 
 # Secrets
 .env
-backend.md
 
 # MacOS
 .DS_Store

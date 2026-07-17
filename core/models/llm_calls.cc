@@ -1,5 +1,4 @@
 #include "llm_calls.h"
-#include "controllers/http_helper.h"
 #include "models.h"
 #include <drogon/drogon.h>
 #include <drogon/HttpClient.h>
@@ -12,6 +11,12 @@
 using json = nlohmann::json;
 using namespace drogon;
 using namespace std;
+
+void apply_auth(const HttpRequestPtr& req, const ModelConfig& model) {
+    if (model.auth != "none") {
+        req->addHeader("api_key", model.auth);
+    }
+}
 
 std::vector<ModelConfig> get_models() {
     string models_file = "users/models/models.json";

@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatBackend
+CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatLMBackend
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatBackend/build
+CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatLMBackend/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,16 +87,16 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles /Users/kjsegovi/Documents/MacChatBackend/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles /Users/kjsegovi/Documents/MacChatLMBackend/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles 0
 .PHONY : all
 
 # The main codegen target
 codegen: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles /Users/kjsegovi/Documents/MacChatBackend/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles /Users/kjsegovi/Documents/MacChatLMBackend/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 codegen
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles 0
 .PHONY : codegen
 
 # The main clean target
@@ -136,149 +136,149 @@ MacChatLM/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/build
 .PHONY : MacChatLM/fast
 
-controllers/Chat.o: controllers/Chat.cc.o
-.PHONY : controllers/Chat.o
+api/health/Health.o: api/health/Health.cc.o
+.PHONY : api/health/Health.o
 
 # target to build an object file
-controllers/Chat.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o
-.PHONY : controllers/Chat.cc.o
+api/health/Health.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/health/Health.cc.o
+.PHONY : api/health/Health.cc.o
 
-controllers/Chat.i: controllers/Chat.cc.i
-.PHONY : controllers/Chat.i
+api/health/Health.i: api/health/Health.cc.i
+.PHONY : api/health/Health.i
 
 # target to preprocess a source file
-controllers/Chat.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Chat.cc.i
-.PHONY : controllers/Chat.cc.i
+api/health/Health.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/health/Health.cc.i
+.PHONY : api/health/Health.cc.i
 
-controllers/Chat.s: controllers/Chat.cc.s
-.PHONY : controllers/Chat.s
+api/health/Health.s: api/health/Health.cc.s
+.PHONY : api/health/Health.s
 
 # target to generate assembly for a file
-controllers/Chat.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Chat.cc.s
-.PHONY : controllers/Chat.cc.s
+api/health/Health.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/health/Health.cc.s
+.PHONY : api/health/Health.cc.s
 
-controllers/Health.o: controllers/Health.cc.o
-.PHONY : controllers/Health.o
+api/models/Models.o: api/models/Models.cc.o
+.PHONY : api/models/Models.o
 
 # target to build an object file
-controllers/Health.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Health.cc.o
-.PHONY : controllers/Health.cc.o
+api/models/Models.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/models/Models.cc.o
+.PHONY : api/models/Models.cc.o
 
-controllers/Health.i: controllers/Health.cc.i
-.PHONY : controllers/Health.i
+api/models/Models.i: api/models/Models.cc.i
+.PHONY : api/models/Models.i
 
 # target to preprocess a source file
-controllers/Health.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Health.cc.i
-.PHONY : controllers/Health.cc.i
+api/models/Models.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/models/Models.cc.i
+.PHONY : api/models/Models.cc.i
 
-controllers/Health.s: controllers/Health.cc.s
-.PHONY : controllers/Health.s
+api/models/Models.s: api/models/Models.cc.s
+.PHONY : api/models/Models.s
 
 # target to generate assembly for a file
-controllers/Health.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/Health.cc.s
-.PHONY : controllers/Health.cc.s
+api/models/Models.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/models/Models.cc.s
+.PHONY : api/models/Models.cc.s
 
-controllers/http_helper.o: controllers/http_helper.cc.o
-.PHONY : controllers/http_helper.o
+api/responses/ResponseController.o: api/responses/ResponseController.cc.o
+.PHONY : api/responses/ResponseController.o
 
 # target to build an object file
-controllers/http_helper.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o
-.PHONY : controllers/http_helper.cc.o
+api/responses/ResponseController.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o
+.PHONY : api/responses/ResponseController.cc.o
 
-controllers/http_helper.i: controllers/http_helper.cc.i
-.PHONY : controllers/http_helper.i
+api/responses/ResponseController.i: api/responses/ResponseController.cc.i
+.PHONY : api/responses/ResponseController.i
 
 # target to preprocess a source file
-controllers/http_helper.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.i
-.PHONY : controllers/http_helper.cc.i
+api/responses/ResponseController.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.i
+.PHONY : api/responses/ResponseController.cc.i
 
-controllers/http_helper.s: controllers/http_helper.cc.s
-.PHONY : controllers/http_helper.s
+api/responses/ResponseController.s: api/responses/ResponseController.cc.s
+.PHONY : api/responses/ResponseController.s
 
 # target to generate assembly for a file
-controllers/http_helper.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.s
-.PHONY : controllers/http_helper.cc.s
+api/responses/ResponseController.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.s
+.PHONY : api/responses/ResponseController.cc.s
 
-controllers/openai_compat.o: controllers/openai_compat.cc.o
-.PHONY : controllers/openai_compat.o
+app/main.o: app/main.cc.o
+.PHONY : app/main.o
 
 # target to build an object file
-controllers/openai_compat.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o
-.PHONY : controllers/openai_compat.cc.o
+app/main.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/app/main.cc.o
+.PHONY : app/main.cc.o
 
-controllers/openai_compat.i: controllers/openai_compat.cc.i
-.PHONY : controllers/openai_compat.i
+app/main.i: app/main.cc.i
+.PHONY : app/main.i
 
 # target to preprocess a source file
-controllers/openai_compat.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.i
-.PHONY : controllers/openai_compat.cc.i
+app/main.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/app/main.cc.i
+.PHONY : app/main.cc.i
 
-controllers/openai_compat.s: controllers/openai_compat.cc.s
-.PHONY : controllers/openai_compat.s
+app/main.s: app/main.cc.s
+.PHONY : app/main.s
 
 # target to generate assembly for a file
-controllers/openai_compat.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.s
-.PHONY : controllers/openai_compat.cc.s
+app/main.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/app/main.cc.s
+.PHONY : app/main.cc.s
 
-main.o: main.cc.o
-.PHONY : main.o
+core/models/llm_calls.o: core/models/llm_calls.cc.o
+.PHONY : core/models/llm_calls.o
 
 # target to build an object file
-main.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/main.cc.o
-.PHONY : main.cc.o
+core/models/llm_calls.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o
+.PHONY : core/models/llm_calls.cc.o
 
-main.i: main.cc.i
-.PHONY : main.i
+core/models/llm_calls.i: core/models/llm_calls.cc.i
+.PHONY : core/models/llm_calls.i
 
 # target to preprocess a source file
-main.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/main.cc.i
-.PHONY : main.cc.i
+core/models/llm_calls.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.i
+.PHONY : core/models/llm_calls.cc.i
 
-main.s: main.cc.s
-.PHONY : main.s
+core/models/llm_calls.s: core/models/llm_calls.cc.s
+.PHONY : core/models/llm_calls.s
 
 # target to generate assembly for a file
-main.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/main.cc.s
-.PHONY : main.cc.s
+core/models/llm_calls.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.s
+.PHONY : core/models/llm_calls.cc.s
 
-models/llm_calls.o: models/llm_calls.cc.o
-.PHONY : models/llm_calls.o
+db/temp_db_controller.o: db/temp_db_controller.cc.o
+.PHONY : db/temp_db_controller.o
 
 # target to build an object file
-models/llm_calls.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o
-.PHONY : models/llm_calls.cc.o
+db/temp_db_controller.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o
+.PHONY : db/temp_db_controller.cc.o
 
-models/llm_calls.i: models/llm_calls.cc.i
-.PHONY : models/llm_calls.i
+db/temp_db_controller.i: db/temp_db_controller.cc.i
+.PHONY : db/temp_db_controller.i
 
 # target to preprocess a source file
-models/llm_calls.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/models/llm_calls.cc.i
-.PHONY : models/llm_calls.cc.i
+db/temp_db_controller.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.i
+.PHONY : db/temp_db_controller.cc.i
 
-models/llm_calls.s: models/llm_calls.cc.s
-.PHONY : models/llm_calls.s
+db/temp_db_controller.s: db/temp_db_controller.cc.s
+.PHONY : db/temp_db_controller.s
 
 # target to generate assembly for a file
-models/llm_calls.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/models/llm_calls.cc.s
-.PHONY : models/llm_calls.cc.s
+db/temp_db_controller.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MacChatLM.dir/build.make CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.s
+.PHONY : db/temp_db_controller.cc.s
 
 # Help Target
 help:
@@ -290,24 +290,24 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... MacChatLM"
-	@echo "... controllers/Chat.o"
-	@echo "... controllers/Chat.i"
-	@echo "... controllers/Chat.s"
-	@echo "... controllers/Health.o"
-	@echo "... controllers/Health.i"
-	@echo "... controllers/Health.s"
-	@echo "... controllers/http_helper.o"
-	@echo "... controllers/http_helper.i"
-	@echo "... controllers/http_helper.s"
-	@echo "... controllers/openai_compat.o"
-	@echo "... controllers/openai_compat.i"
-	@echo "... controllers/openai_compat.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
-	@echo "... models/llm_calls.o"
-	@echo "... models/llm_calls.i"
-	@echo "... models/llm_calls.s"
+	@echo "... api/health/Health.o"
+	@echo "... api/health/Health.i"
+	@echo "... api/health/Health.s"
+	@echo "... api/models/Models.o"
+	@echo "... api/models/Models.i"
+	@echo "... api/models/Models.s"
+	@echo "... api/responses/ResponseController.o"
+	@echo "... api/responses/ResponseController.i"
+	@echo "... api/responses/ResponseController.s"
+	@echo "... app/main.o"
+	@echo "... app/main.i"
+	@echo "... app/main.s"
+	@echo "... core/models/llm_calls.o"
+	@echo "... core/models/llm_calls.i"
+	@echo "... core/models/llm_calls.s"
+	@echo "... db/temp_db_controller.o"
+	@echo "... db/temp_db_controller.i"
+	@echo "... db/temp_db_controller.s"
 .PHONY : help
 
 

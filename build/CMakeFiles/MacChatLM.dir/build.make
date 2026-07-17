@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatBackend
+CMAKE_SOURCE_DIR = /Users/kjsegovi/Documents/MacChatLMBackend
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatBackend/build
+CMAKE_BINARY_DIR = /Users/kjsegovi/Documents/MacChatLMBackend/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/MacChatLM.dir/depend.make
@@ -72,108 +72,108 @@ include CMakeFiles/MacChatLM.dir/flags.make
 CMakeFiles/MacChatLM.dir/codegen:
 .PHONY : CMakeFiles/MacChatLM.dir/codegen
 
-CMakeFiles/MacChatLM.dir/main.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/main.cc.o: /Users/kjsegovi/Documents/MacChatBackend/main.cc
-CMakeFiles/MacChatLM.dir/main.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MacChatLM.dir/main.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/main.cc.o -MF CMakeFiles/MacChatLM.dir/main.cc.o.d -o CMakeFiles/MacChatLM.dir/main.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/main.cc
+CMakeFiles/MacChatLM.dir/app/main.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/app/main.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc
+CMakeFiles/MacChatLM.dir/app/main.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MacChatLM.dir/app/main.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/app/main.cc.o -MF CMakeFiles/MacChatLM.dir/app/main.cc.o.d -o CMakeFiles/MacChatLM.dir/app/main.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc
 
-CMakeFiles/MacChatLM.dir/main.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/main.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/main.cc > CMakeFiles/MacChatLM.dir/main.cc.i
+CMakeFiles/MacChatLM.dir/app/main.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/app/main.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc > CMakeFiles/MacChatLM.dir/app/main.cc.i
 
-CMakeFiles/MacChatLM.dir/main.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/main.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/main.cc -o CMakeFiles/MacChatLM.dir/main.cc.s
+CMakeFiles/MacChatLM.dir/app/main.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/app/main.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc -o CMakeFiles/MacChatLM.dir/app/main.cc.s
 
-CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o: /Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc
-CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o -MF CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o.d -o CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc
+CMakeFiles/MacChatLM.dir/api/health/Health.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/api/health/Health.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc
+CMakeFiles/MacChatLM.dir/api/health/Health.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MacChatLM.dir/api/health/Health.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/api/health/Health.cc.o -MF CMakeFiles/MacChatLM.dir/api/health/Health.cc.o.d -o CMakeFiles/MacChatLM.dir/api/health/Health.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc
 
-CMakeFiles/MacChatLM.dir/models/llm_calls.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/models/llm_calls.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc > CMakeFiles/MacChatLM.dir/models/llm_calls.cc.i
+CMakeFiles/MacChatLM.dir/api/health/Health.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/api/health/Health.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc > CMakeFiles/MacChatLM.dir/api/health/Health.cc.i
 
-CMakeFiles/MacChatLM.dir/models/llm_calls.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/models/llm_calls.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc -o CMakeFiles/MacChatLM.dir/models/llm_calls.cc.s
+CMakeFiles/MacChatLM.dir/api/health/Health.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/api/health/Health.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc -o CMakeFiles/MacChatLM.dir/api/health/Health.cc.s
 
-CMakeFiles/MacChatLM.dir/controllers/Health.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/controllers/Health.cc.o: /Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc
-CMakeFiles/MacChatLM.dir/controllers/Health.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MacChatLM.dir/controllers/Health.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/controllers/Health.cc.o -MF CMakeFiles/MacChatLM.dir/controllers/Health.cc.o.d -o CMakeFiles/MacChatLM.dir/controllers/Health.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc
+CMakeFiles/MacChatLM.dir/api/models/Models.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/api/models/Models.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc
+CMakeFiles/MacChatLM.dir/api/models/Models.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MacChatLM.dir/api/models/Models.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/api/models/Models.cc.o -MF CMakeFiles/MacChatLM.dir/api/models/Models.cc.o.d -o CMakeFiles/MacChatLM.dir/api/models/Models.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc
 
-CMakeFiles/MacChatLM.dir/controllers/Health.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/controllers/Health.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc > CMakeFiles/MacChatLM.dir/controllers/Health.cc.i
+CMakeFiles/MacChatLM.dir/api/models/Models.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/api/models/Models.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc > CMakeFiles/MacChatLM.dir/api/models/Models.cc.i
 
-CMakeFiles/MacChatLM.dir/controllers/Health.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/controllers/Health.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc -o CMakeFiles/MacChatLM.dir/controllers/Health.cc.s
+CMakeFiles/MacChatLM.dir/api/models/Models.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/api/models/Models.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc -o CMakeFiles/MacChatLM.dir/api/models/Models.cc.s
 
-CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o: /Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc
-CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o -MF CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o.d -o CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc
+CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc
+CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o -MF CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o.d -o CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc
 
-CMakeFiles/MacChatLM.dir/controllers/Chat.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/controllers/Chat.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc > CMakeFiles/MacChatLM.dir/controllers/Chat.cc.i
+CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc > CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.i
 
-CMakeFiles/MacChatLM.dir/controllers/Chat.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/controllers/Chat.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc -o CMakeFiles/MacChatLM.dir/controllers/Chat.cc.s
+CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc -o CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.s
 
-CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o: /Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc
-CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o -MF CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o.d -o CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc
+CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc
+CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o -MF CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o.d -o CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc
 
-CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc > CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.i
+CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc > CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.i
 
-CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc -o CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.s
+CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc -o CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.s
 
-CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o: CMakeFiles/MacChatLM.dir/flags.make
-CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o: /Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc
-CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o -MF CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o.d -o CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc
+CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o: CMakeFiles/MacChatLM.dir/flags.make
+CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o: /Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc
+CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o: CMakeFiles/MacChatLM.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o -MF CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o.d -o CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc
 
-CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc > CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.i
+CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc > CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.i
 
-CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc -o CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.s
+CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc -o CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.s
 
 # Object files for target MacChatLM
 MacChatLM_OBJECTS = \
-"CMakeFiles/MacChatLM.dir/main.cc.o" \
-"CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o" \
-"CMakeFiles/MacChatLM.dir/controllers/Health.cc.o" \
-"CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o" \
-"CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o" \
-"CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o"
+"CMakeFiles/MacChatLM.dir/app/main.cc.o" \
+"CMakeFiles/MacChatLM.dir/api/health/Health.cc.o" \
+"CMakeFiles/MacChatLM.dir/api/models/Models.cc.o" \
+"CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o" \
+"CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o" \
+"CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o"
 
 # External object files for target MacChatLM
 MacChatLM_EXTERNAL_OBJECTS =
 
-MacChatLM: CMakeFiles/MacChatLM.dir/main.cc.o
-MacChatLM: CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o
-MacChatLM: CMakeFiles/MacChatLM.dir/controllers/Health.cc.o
-MacChatLM: CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o
-MacChatLM: CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o
-MacChatLM: CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/app/main.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/api/health/Health.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/api/models/Models.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o
+MacChatLM: CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o
 MacChatLM: CMakeFiles/MacChatLM.dir/build.make
 MacChatLM: /usr/local/lib/libdrogon.a
 MacChatLM: /usr/local/lib/libtrantor.a
@@ -188,7 +188,7 @@ MacChatLM: /opt/homebrew/opt/brotli/lib/libbrotlicommon.dylib
 MacChatLM: /opt/homebrew/opt/sqlite/lib/libsqlite3.dylib
 MacChatLM: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/libz.tbd
 MacChatLM: CMakeFiles/MacChatLM.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable MacChatLM"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable MacChatLM"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/MacChatLM.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -200,6 +200,6 @@ CMakeFiles/MacChatLM.dir/clean:
 .PHONY : CMakeFiles/MacChatLM.dir/clean
 
 CMakeFiles/MacChatLM.dir/depend:
-	cd /Users/kjsegovi/Documents/MacChatBackend/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/kjsegovi/Documents/MacChatBackend /Users/kjsegovi/Documents/MacChatBackend /Users/kjsegovi/Documents/MacChatBackend/build /Users/kjsegovi/Documents/MacChatBackend/build /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/MacChatLM.dir/DependInfo.cmake "--color=$(COLOR)" MacChatLM
+	cd /Users/kjsegovi/Documents/MacChatLMBackend/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/kjsegovi/Documents/MacChatLMBackend /Users/kjsegovi/Documents/MacChatLMBackend /Users/kjsegovi/Documents/MacChatLMBackend/build /Users/kjsegovi/Documents/MacChatLMBackend/build /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/MacChatLM.dir/DependInfo.cmake "--color=$(COLOR)" MacChatLM
 .PHONY : CMakeFiles/MacChatLM.dir/depend
 

@@ -1,6 +1,7 @@
 #ifndef MACCHATLM_LLM_CALLS_H
 #define MACCHATLM_LLM_CALLS_H
 
+#include <drogon/HttpRequest.h>
 #include <drogon/utils/coroutine.h>
 #include <nlohmann/json.hpp>
 #include <string>
@@ -12,6 +13,7 @@ struct UpstreamLlmResponse {
     std::string body;
 };
 
+void apply_auth(const drogon::HttpRequestPtr& req, const ModelConfig& model);
 std::vector<ModelConfig> get_models();
 drogon::Task<UpstreamLlmResponse> llm_proxy_coro(const ModelConfig& model,
                                                  const nlohmann::json& payload);

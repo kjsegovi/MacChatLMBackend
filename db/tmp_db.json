@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "name": "Gemma4",
+      "provider": "llamacpp",
+      "base_url": "https://needtomakethis",
+      "model": "gemma4",
+      "auth": "none",
+      "enabled": true,
+      "api_style": "responses",
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": false,
+        "streaming": true
+      },
+      "reasoning": {
+        "supported": true,
+        "levels": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_level": "none"
+      },
+      "limits": {
+        "max_tokens": 60000
+      },
+      "routing": {
+        "tags": [
+          "none"
+        ],
+        "priority": 10
+      },
+      "health": "available",
+      "last_checked": "2025-07-26"
+    },
+    {
+      "name": "ChatGPT5.6-Luna",
+      "provider": "OpenAI",
+      "base_url": "https://api.openai.com/v1/responses",
+      "model": "gpt-5.6-luna",
+      "auth": "OPENAI_API",
+      "enabled": true,
+      "api_style": "responses",
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": true,
+        "streaming": true
+      },
+      "reasoning": {
+        "supported": true,
+        "levels": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_level": "medium"
+      },
+      "limits": {
+        "max_tokens": 243000
+      },
+      "routing": {
+        "tags": [
+          "none"
+        ],
+        "priority": 100
+      },
+      "health": "available",
+      "last_checked": "2025-07-26"
+    },
+    {
+      "name": "ChatGPT5.6-Terra",
+      "provider": "OpenAI",
+      "base_url": "https://api.openai.com/v1/responses",
+      "model": "gpt-5.6-terra",
+      "auth": "OPENAI_API",
+      "enabled": true,
+      "api_style": "responses",
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": true,
+        "streaming": true
+      },
+      "reasoning": {
+        "supported": true,
+        "levels": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_level": "medium"
+      },
+      "limits": {
+        "max_tokens": 243000
+      },
+      "routing": {
+        "tags": [
+          "none"
+        ],
+        "priority": 100
+      },
+      "health": "available",
+      "last_checked": "2025-07-26"
+    },
+    {
+      "name": "ChatGPT5.6-Sol",
+      "provider": "OpenAI",
+      "base_url": "https://api.openai.com/v1/responses",
+      "model": "gpt-5.6-sol",
+      "auth": "OPENAI_API",
+      "enabled": true,
+      "api_style": "responses",
+      "capabilities": {
+        "tools": true,
+        "reasoning": true,
+        "vision": true,
+        "streaming": true
+      },
+      "reasoning": {
+        "supported": true,
+        "levels": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_level": "medium"
+      },
+      "limits": {
+        "max_tokens": 243000
+      },
+      "routing": {
+        "tags": [
+          "none"
+        ],
+        "priority": 100
+      },
+      "health": "available",
+      "last_checked": "2025-07-26"
+    }
+  ]
+}

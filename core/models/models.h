@@ -1,5 +1,7 @@
 #ifndef MACCHATLM_MODELS_H
 #define MACCHATLM_MODELS_H
+#include <chrono>
+#include <optional>
 #include <string>
 #include <vector>
 
@@ -11,9 +13,9 @@ struct ModelReasoning {
 
 struct ModelCapabilities {
     bool tools;
+    bool reasoning;
     bool vision;
     bool streaming;
-    ModelReasoning reasoning;
 };
 
 struct ModelLimits {
@@ -26,7 +28,6 @@ struct ModelRouting {
 };
 
 struct ModelConfig {
-    std::string id;
     std::string name;
     std::string provider;
     std::string base_url;
@@ -38,6 +39,9 @@ struct ModelConfig {
     ModelReasoning reasoning;
     ModelLimits limits;
     ModelRouting routing;
+    std::string health;
+    std::optional<std::chrono::sys_seconds> last_checked;
+
 };
 
 struct ModelResponse {

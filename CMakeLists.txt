@@ -5,7 +5,6 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-include_directories(.)
 include(FetchContent)
 
 FetchContent_Declare(
@@ -18,18 +17,23 @@ FetchContent_MakeAvailable(nlohmann_json)
 find_package(Drogon CONFIG REQUIRED)
 
 add_executable(MacChatLM
-        main.cc
-        models/llm_calls.cc
-        models/llm_calls.h
-        models/models.h
-        controllers/Health.h
-        controllers/Health.cc
-        controllers/Chat.h
-        controllers/Chat.cc
-        controllers/openai_compat.cc
-        controllers/openai_compat.h
-        controllers/http_helper.cc
-        controllers/http_helper.h
+        app/main.cc
+        api/health/Health.cc
+        api/health/Health.h
+        api/models/Models.cc
+        api/models/Models.h
+        api/responses/ResponseController.cc
+        api/responses/ResponseController.h
+        core/models/llm_calls.cc
+        core/models/llm_calls.h
+        core/models/models.h
+        db/temp_db_controller.cc
+)
+
+target_include_directories(MacChatLM PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/api
+    ${CMAKE_CURRENT_SOURCE_DIR}/core
 )
 
 target_link_libraries(MacChatLM PRIVATE

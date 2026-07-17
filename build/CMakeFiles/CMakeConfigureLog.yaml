@@ -289,7 +289,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is AppleClang, found in:
-        /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/4.3.4/CompilerIdC/a.out
+        /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/4.3.4/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -1393,7 +1393,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/4.3.4/CompilerIdCXX/a.out
+        /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/4.3.4/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -1536,8 +1536,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z"
-      binary: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z"
+      source: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z"
+      binary: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -1550,18 +1550,18 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z'
+        Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_050c0/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_050c0.dir/build.make CMakeFiles/cmTC_050c0.dir/build
-        Building C object CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o
-        /usr/bin/clang   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4c68c/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4c68c.dir/build.make CMakeFiles/cmTC_4c68c.dir/build
+        Building C object CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o
+        /usr/bin/clang   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
@@ -1574,15 +1574,15 @@ events:
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking C executable cmTC_050c0
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_050c0.dir/link.txt --verbose=1
+        Linking C executable cmTC_4c68c
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4c68c.dir/link.txt --verbose=1
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_050c0 -L/usr/local/lib -v CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4c68c -L/usr/local/lib -v CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1267
-        BUILD 18:30:29 Apr 22 2026
+        BUILD 16:38:58 Jun  8 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
         will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
         LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
@@ -1593,7 +1593,7 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/clang  -arch arm64 -v -Wl,-v CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -o cmTC_050c0
+        /usr/bin/clang  -arch arm64 -v -Wl,-v CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -o cmTC_4c68c
         
       exitCode: 0
   -
@@ -1637,18 +1637,18 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z']
+        ignore line: [Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_050c0/fast]
-        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_050c0.dir/build.make CMakeFiles/cmTC_050c0.dir/build]
-        ignore line: [Building C object CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/clang   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4c68c/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4c68c.dir/build.make CMakeFiles/cmTC_4c68c.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/clang   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-C2730Z -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ncgS3z -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"]
@@ -1661,13 +1661,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking C executable cmTC_050c0]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_050c0.dir/link.txt --verbose=1]
+        ignore line: [Linking C executable cmTC_4c68c]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4c68c.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_050c0 -L/usr/local/lib -v CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4c68c -L/usr/local/lib -v CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1684,10 +1684,10 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_050c0] ==> ignore
+          arg [cmTC_4c68c] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_050c0.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_4c68c.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
         linker tool for 'C': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
@@ -1716,7 +1716,7 @@ events:
     message: |
       Running the C compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
       @(#)PROGRAM:ld PROJECT:ld-1267
-      BUILD 18:30:29 Apr 22 2026
+      BUILD 16:38:58 Jun  8 2026
       configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
       will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
       LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
@@ -1730,8 +1730,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7"
-      binary: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7"
+      source: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv"
+      binary: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1745,19 +1745,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7'
+        Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4fafa/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4fafa.dir/build.make CMakeFiles/cmTC_4fafa.dir/build
-        Building CXX object CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/clang++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4ab1d/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4ab1d.dir/build.make CMakeFiles/cmTC_4ab1d.dir/build
+        Building CXX object CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/clang++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
@@ -1771,15 +1771,15 @@ events:
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_4fafa
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4fafa.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_4ab1d
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ab1d.dir/link.txt --verbose=1
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4fafa -L/usr/local/lib -v CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4ab1d -L/usr/local/lib -v CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1267
-        BUILD 18:30:29 Apr 22 2026
+        BUILD 16:38:58 Jun  8 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
         will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
         LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
@@ -1790,7 +1790,7 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/clang++  -arch arm64 -v -Wl,-v CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_4fafa
+        /usr/bin/clang++  -arch arm64 -v -Wl,-v CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_4ab1d
         
       exitCode: 0
   -
@@ -1836,19 +1836,19 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7']
+        ignore line: [Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4fafa/fast]
-        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4fafa.dir/build.make CMakeFiles/cmTC_4fafa.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/clang++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4ab1d/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4ab1d.dir/build.make CMakeFiles/cmTC_4ab1d.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/clang++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7 -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-jhkVW7 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-S4Njzv -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"]
@@ -1862,13 +1862,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_4fafa]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4fafa.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_4ab1d]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ab1d.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4fafa -L/usr/local/lib -v CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_4ab1d -L/usr/local/lib -v CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1885,10 +1885,10 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_4fafa] ==> ignore
+          arg [cmTC_4ab1d] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_4fafa.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_4ab1d.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
@@ -1918,7 +1918,7 @@ events:
     message: |
       Running the CXX compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
       @(#)PROGRAM:ld PROJECT:ld-1267
-      BUILD 18:30:29 Apr 22 2026
+      BUILD 16:38:58 Jun  8 2026
       configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
       will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
       LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
@@ -1933,7 +1933,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2158:EVAL:2 (__FetchContent_doPopulation)"
       - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2158 (cmake_language)"
       - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2399 (__FetchContent_Populate)"
-      - "CMakeLists.txt:16 (FetchContent_MakeAvailable)"
+      - "CMakeLists.txt:15 (FetchContent_MakeAvailable)"
     mode: "program"
     variable: "GIT_EXECUTABLE"
     description: "Git command line client"
@@ -2073,21 +2073,18 @@ events:
   -
     kind: "find_package-v1"
     backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCURL.cmake:174 (find_package)"
-      - "CMakeLists.txt:18 (find_package)"
-    name: "CURL"
+      - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:39 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
+    name: "jsoncpp"
     configs:
       -
-        filename: "CURL.cps"
+        filename: "jsoncpp.cps"
         kind: "cps"
       -
-        filename: "curl.cps"
-        kind: "cps"
-      -
-        filename: "CURLConfig.cmake"
+        filename: "jsoncppConfig.cmake"
         kind: "cmake"
       -
-        filename: "curl-config.cmake"
+        filename: "jsoncpp-config.cmake"
         kind: "cmake"
     version_request:
       exact: false
@@ -2098,7 +2095,7 @@ events:
       policy_scope: true
       bypass_provider: false
       names:
-        - "CURL"
+        - "jsoncpp"
       path_suffixes:
         - ""
       paths:
@@ -2113,966 +2110,189 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/CURLConfig.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/curl-config.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/curl-config.cmake"
+        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/curl-config.cmake"
+        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.bun/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.bun/curl-config.cmake"
+        path: "/Users/kjsegovi/.bun/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.bun/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.bun/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.bun/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.bun/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.bun/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.bun/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.bun/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.deno/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.deno/curl-config.cmake"
+        path: "/Users/kjsegovi/.deno/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.deno/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.deno/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.deno/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.deno/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.deno/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.deno/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.deno/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/CURLConfig.cmake"
+        path: "/Users/kjsegovi/Library/Python/3.9/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Library/Python/3.9/curl-config.cmake"
+        path: "/Users/kjsegovi/Library/Python/3.9/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/Library/Python/3.9/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/Library/Python/3.9/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/Library/Python/3.9/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/curl-config.cmake"
+        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/CURLConfig.cmake"
+        path: "/Users/kjsegovi/.local/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/curl-config.cmake"
+        path: "/Users/kjsegovi/.local/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/lib64/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/lib64/cps/curl.cps"
+        path: "/Users/kjsegovi/.local/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/lib/cps/CURL.cps"
+        path: "/Users/kjsegovi/.local/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/.local/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/CURLConfig.cmake"
+        path: "/opt/homebrew/jsoncppConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/opt/homebrew/curl-config.cmake"
+        path: "/opt/homebrew/jsoncpp-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/opt/homebrew/lib64/cps/CURL.cps"
+        path: "/opt/homebrew/lib64/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/opt/homebrew/lib64/cps/curl.cps"
+        path: "/opt/homebrew/lib/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/opt/homebrew/lib/cps/CURL.cps"
+        path: "/opt/homebrew/share/cps/jsoncpp.cps"
         mode: "cps"
         reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Cryptexes/App/usr/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Apple/usr/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/usr/local/go/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.cargo/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/go/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Library/Frameworks/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/System/Library/Frameworks/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Applications/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Applications/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/CURLConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/curl-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/lib64/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/lib64/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/lib/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/lib/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/share/cps/CURL.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/Xcode.app/Contents/Developer/Applications/share/cps/curl.cps"
-        mode: "cps"
-        reason: "no_exist"
-    found: null
+    found:
+      path: "/opt/homebrew/lib/cmake/jsoncpp/jsoncppConfig.cmake"
+      mode: "config"
+      version: ""
     search_context:
       ENV{PATH}:
         - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin"
@@ -3130,8 +2350,14 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
-      - "/opt/homebrew/share/cmake/Modules/FindCURL.cmake:189 (find_package)"
-      - "CMakeLists.txt:18 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/FindOpenSSL.cmake:295 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/local/lib/cmake/Trantor/TrantorConfig.cmake:40 (find_dependency)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "program"
     variable: "PKG_CONFIG_EXECUTABLE"
     description: "pkg-config executable"
@@ -3380,921 +2606,6 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCURL.cmake:201 (find_path)"
-      - "CMakeLists.txt:18 (find_package)"
-    mode: "path"
-    variable: "CURL_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "FIRST"
-      SearchAppBundle: "FIRST"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "curl/curl.h"
-    candidate_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/sbin/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
-      - "/pkg/env/global/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/usr/local/go/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/.lmstudio/bin/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/include/"
-      - "/opt/homebrew/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/sw/include/"
-      - "/sw/"
-      - "/opt/local/include/"
-      - "/opt/local/"
-      - "/usr/include/X11/"
-      - "/Users/kjsegovi/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/Network/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    searched_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.bun/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.deno/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.local/bin/curl.framework/Headers/curl.h"
-      - "/opt/homebrew/bin/curl.framework/Headers/curl.h"
-      - "/opt/homebrew/sbin/curl.framework/Headers/curl.h"
-      - "/usr/local/bin/curl.framework/Headers/curl.h"
-      - "/System/Cryptexes/App/usr/bin/curl.framework/Headers/curl.h"
-      - "/usr/bin/curl.framework/Headers/curl.h"
-      - "/bin/curl.framework/Headers/curl.h"
-      - "/usr/sbin/curl.framework/Headers/curl.h"
-      - "/sbin/curl.framework/Headers/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/curl.framework/Headers/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/curl.framework/Headers/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/curl.framework/Headers/curl.h"
-      - "/pkg/env/global/bin/curl.framework/Headers/curl.h"
-      - "/Library/Apple/usr/bin/curl.framework/Headers/curl.h"
-      - "/Applications/VMware Fusion.app/Contents/Public/curl.framework/Headers/curl.h"
-      - "/usr/local/go/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.cargo/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/go/bin/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.lmstudio/bin/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/curl.framework/Headers/curl.h"
-      - "/opt/homebrew/include/curl.framework/Headers/curl.h"
-      - "/opt/homebrew/curl.framework/Headers/curl.h"
-      - "/usr/local/include/curl.framework/Headers/curl.h"
-      - "/usr/local/curl.framework/Headers/curl.h"
-      - "/usr/include/curl.framework/Headers/curl.h"
-      - "/usr/curl.framework/Headers/curl.h"
-      - "/include/curl.framework/Headers/curl.h"
-      - "/usr/X11R6/include/curl.framework/Headers/curl.h"
-      - "/usr/X11R6/curl.framework/Headers/curl.h"
-      - "/usr/pkg/include/curl.framework/Headers/curl.h"
-      - "/usr/pkg/curl.framework/Headers/curl.h"
-      - "/opt/include/curl.framework/Headers/curl.h"
-      - "/opt/curl.framework/Headers/curl.h"
-      - "/sw/include/curl.framework/Headers/curl.h"
-      - "/sw/curl.framework/Headers/curl.h"
-      - "/opt/local/include/curl.framework/Headers/curl.h"
-      - "/opt/local/curl.framework/Headers/curl.h"
-      - "/usr/include/X11/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Network/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/System/Library/Frameworks/curl.framework/Headers/curl.h"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/curl/curl.h"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts/curl/curl.h"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/curl/curl.h"
-      - "/Users/kjsegovi/.bun/bin/curl/curl.h"
-      - "/Users/kjsegovi/.deno/bin/curl/curl.h"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/curl/curl.h"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/curl/curl.h"
-      - "/Users/kjsegovi/.local/bin/curl/curl.h"
-      - "/opt/homebrew/bin/curl/curl.h"
-      - "/opt/homebrew/sbin/curl/curl.h"
-      - "/usr/local/bin/curl/curl.h"
-      - "/System/Cryptexes/App/usr/bin/curl/curl.h"
-      - "/usr/bin/curl/curl.h"
-      - "/bin/curl/curl.h"
-      - "/usr/sbin/curl/curl.h"
-      - "/sbin/curl/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/curl/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/curl/curl.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/curl/curl.h"
-      - "/pkg/env/global/bin/curl/curl.h"
-      - "/Library/Apple/usr/bin/curl/curl.h"
-      - "/Applications/VMware Fusion.app/Contents/Public/curl/curl.h"
-      - "/usr/local/go/bin/curl/curl.h"
-      - "/Users/kjsegovi/.cargo/bin/curl/curl.h"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/curl/curl.h"
-      - "/Users/kjsegovi/go/bin/curl/curl.h"
-      - "/Users/kjsegovi/.lmstudio/bin/curl/curl.h"
-    found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/"
-    search_context:
-      ENV{PATH}:
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin"
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts"
-        - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin"
-        - "/Users/kjsegovi/.bun/bin"
-        - "/Users/kjsegovi/.deno/bin"
-        - "/Users/kjsegovi/Library/Python/3.9/bin"
-        - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin"
-        - "/Users/kjsegovi/.local/bin"
-        - "/opt/homebrew/bin"
-        - "/opt/homebrew/sbin"
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/Library/Apple/usr/bin"
-        - "/Applications/VMware Fusion.app/Contents/Public"
-        - "/usr/local/go/bin"
-        - "/Users/kjsegovi/.cargo/bin"
-        - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts"
-        - "/Users/kjsegovi/go/bin"
-        - "/Users/kjsegovi/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCURL.cmake:208 (find_library)"
-      - "CMakeLists.txt:18 (find_package)"
-    mode: "library"
-    variable: "CURL_LIBRARY_RELEASE"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "FIRST"
-      SearchAppBundle: "FIRST"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "curl"
-      - "curllib"
-      - "libcurl_imp"
-      - "curllib_static"
-      - "libcurl"
-      - "libcurl_a"
-    candidate_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/sbin/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/usr/local/go/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/lib/"
-      - "/opt/homebrew/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/opt/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    searched_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-    found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/libcurl.tbd"
-    search_context:
-      ENV{PATH}:
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin"
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts"
-        - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin"
-        - "/Users/kjsegovi/.bun/bin"
-        - "/Users/kjsegovi/.deno/bin"
-        - "/Users/kjsegovi/Library/Python/3.9/bin"
-        - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin"
-        - "/Users/kjsegovi/.local/bin"
-        - "/opt/homebrew/bin"
-        - "/opt/homebrew/sbin"
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/Library/Apple/usr/bin"
-        - "/Applications/VMware Fusion.app/Contents/Public"
-        - "/usr/local/go/bin"
-        - "/Users/kjsegovi/.cargo/bin"
-        - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts"
-        - "/Users/kjsegovi/go/bin"
-        - "/Users/kjsegovi/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCURL.cmake:223 (find_library)"
-      - "CMakeLists.txt:18 (find_package)"
-    mode: "library"
-    variable: "CURL_LIBRARY_DEBUG"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "FIRST"
-      SearchAppBundle: "FIRST"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "libcurl-d_imp"
-      - "libcurl-d"
-    candidate_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/sbin/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/usr/local/go/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/lib/"
-      - "/opt/homebrew/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/opt/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    searched_directories:
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.bun/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/.deno/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/Library/Python/3.9/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/Users/kjsegovi/.local/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/bin/"
-      - "/opt/homebrew/sbin/"
-      - "/opt/homebrew/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/sbin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Library/Apple/usr/bin/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/Applications/VMware Fusion.app/Contents/Public/"
-      - "/usr/local/go/bin/"
-      - "/usr/local/go/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/.cargo/bin/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Users/kjsegovi/go/bin/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/lib/"
-      - "/opt/homebrew/lib/"
-      - "/opt/homebrew/"
-      - "/opt/homebrew/"
-      - "/usr/local/lib/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/local/"
-      - "/usr/lib/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/usr/"
-      - "/opt/"
-      - "/opt/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
-      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin"
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts"
-        - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin"
-        - "/Users/kjsegovi/.bun/bin"
-        - "/Users/kjsegovi/.deno/bin"
-        - "/Users/kjsegovi/Library/Python/3.9/bin"
-        - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin"
-        - "/Users/kjsegovi/.local/bin"
-        - "/opt/homebrew/bin"
-        - "/opt/homebrew/sbin"
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/Library/Apple/usr/bin"
-        - "/Applications/VMware Fusion.app/Contents/Public"
-        - "/usr/local/go/bin"
-        - "/Users/kjsegovi/.cargo/bin"
-        - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts"
-        - "/Users/kjsegovi/go/bin"
-        - "/Users/kjsegovi/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find_package-v1"
-    backtrace:
-      - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:39 (find_package)"
-      - "CMakeLists.txt:19 (find_package)"
-    name: "jsoncpp"
-    configs:
-      -
-        filename: "jsoncpp.cps"
-        kind: "cps"
-      -
-        filename: "jsoncppConfig.cmake"
-        kind: "cmake"
-      -
-        filename: "jsoncpp-config.cmake"
-        kind: "cmake"
-    version_request:
-      exact: false
-    settings:
-      required: "optional"
-      quiet: true
-      global: false
-      policy_scope: true
-      bypass_provider: false
-      names:
-        - "jsoncpp"
-      path_suffixes:
-        - ""
-      paths:
-        CMAKE_FIND_USE_CMAKE_PATH: true
-        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-        CMAKE_FIND_USE_INSTALL_PREFIX: true
-        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
-        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
-        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
-        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
-    candidates:
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.bun/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.deno/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/Library/Python/3.9/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.nvm/versions/node/v24.14.0/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/kjsegovi/.local/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/jsoncppConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/jsoncpp-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib64/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/lib/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/share/cps/jsoncpp.cps"
-        mode: "cps"
-        reason: "no_exist"
-    found:
-      path: "/opt/homebrew/lib/cmake/jsoncpp/jsoncppConfig.cmake"
-      mode: "config"
-      version: ""
-    search_context:
-      ENV{PATH}:
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/bin"
-        - "/Users/kjsegovi/.local/share/mise/installs/elixir/1.19.2-otp-28/.mix/escripts"
-        - "/Users/kjsegovi/.local/share/mise/installs/erlang/latest/bin"
-        - "/Users/kjsegovi/.bun/bin"
-        - "/Users/kjsegovi/.deno/bin"
-        - "/Users/kjsegovi/Library/Python/3.9/bin"
-        - "/Users/kjsegovi/.nvm/versions/node/v24.14.0/bin"
-        - "/Users/kjsegovi/.local/bin"
-        - "/opt/homebrew/bin"
-        - "/opt/homebrew/sbin"
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/Library/Apple/usr/bin"
-        - "/Applications/VMware Fusion.app/Contents/Public"
-        - "/usr/local/go/bin"
-        - "/Users/kjsegovi/.cargo/bin"
-        - "/Users/kjsegovi/Library/Application Support/JetBrains/Toolbox/scripts"
-        - "/Users/kjsegovi/go/bin"
-        - "/Users/kjsegovi/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
-        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find-v1"
-    backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindOpenSSL.cmake:370 (find_path)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
@@ -4302,7 +2613,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "OPENSSL_INCLUDE_DIR"
     description: "Path to a file."
@@ -4667,7 +2978,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "OPENSSL_SSL_LIBRARY"
     description: "Path to a library."
@@ -4862,7 +3173,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "OPENSSL_CRYPTO_LIBRARY"
     description: "Path to a library."
@@ -5007,7 +3318,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "C-ARES_INCLUDE_DIRS"
     description: "Path to a file."
@@ -5174,7 +3485,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "C-ARES_LIBRARIES"
     description: "Path to a library."
@@ -5317,12 +3628,12 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-2b0yno"
-      binary: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-2b0yno"
+      source: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-HFapAO"
+      binary: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-HFapAO"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -5336,15 +3647,15 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-2b0yno'
+        Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-HFapAO'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_deefe/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_deefe.dir/build.make CMakeFiles/cmTC_deefe.dir/build
-        Building C object CMakeFiles/cmTC_deefe.dir/src.c.o
-        /usr/bin/clang -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_deefe.dir/src.c.o -MF CMakeFiles/cmTC_deefe.dir/src.c.o.d -o CMakeFiles/cmTC_deefe.dir/src.c.o -c /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-2b0yno/src.c
-        Linking C executable cmTC_deefe
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_deefe.dir/link.txt --verbose=1
-        /usr/bin/clang  -arch arm64 CMakeFiles/cmTC_deefe.dir/src.c.o -o cmTC_deefe
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_badf4/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_badf4.dir/build.make CMakeFiles/cmTC_badf4.dir/build
+        Building C object CMakeFiles/cmTC_badf4.dir/src.c.o
+        /usr/bin/clang -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_badf4.dir/src.c.o -MF CMakeFiles/cmTC_badf4.dir/src.c.o.d -o CMakeFiles/cmTC_badf4.dir/src.c.o -c /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-HFapAO/src.c
+        Linking C executable cmTC_badf4
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_badf4.dir/link.txt --verbose=1
+        /usr/bin/clang  -arch arm64 CMakeFiles/cmTC_badf4.dir/src.c.o -o cmTC_badf4
         
       exitCode: 0
   -
@@ -5353,7 +3664,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:44 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     name: "Trantor"
     configs:
       -
@@ -5392,35 +3703,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/TrantorConfig.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/TrantorConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/trantor-config.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/trantor-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/Trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib64/cps/Trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib64/cps/trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/Trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib/cps/Trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib/cps/trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/Trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/share/cps/Trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/trantor.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/share/cps/trantor.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5778,7 +4089,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:46 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "UUID_INCLUDE_DIR"
     description: "Path to a file."
@@ -6051,7 +4362,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:46 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "UUID_LIBRARY"
     description: "Path to a library."
@@ -6191,7 +4502,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:46 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "UUID_LIBRARY_DEBUG"
     description: "Path to a library."
@@ -6344,7 +4655,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:48 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "ZLIB_INCLUDE_DIR"
     description: "Path to a file."
@@ -6592,7 +4903,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:48 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "ZLIB_LIBRARY_RELEASE"
     description: "Path to a library."
@@ -6885,7 +5196,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:48 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "ZLIB_LIBRARY_DEBUG"
     description: "Path to a library."
@@ -7362,7 +5673,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:53 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "SQLITE3_INCLUDE_DIRS"
     description: "Path to a file."
@@ -7500,7 +5811,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:53 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "SQLITE3_LIBRARIES"
     description: "Path to a library."
@@ -7617,7 +5928,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:59 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "path"
     variable: "BROTLI_INCLUDE_DIR"
     description: "Path to a file."
@@ -7821,7 +6132,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:59 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "BROTLICOMMON_LIBRARY"
     description: "Path to a library."
@@ -7945,7 +6256,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:59 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "BROTLIDEC_LIBRARY"
     description: "Path to a library."
@@ -8069,7 +6380,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:59 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     mode: "library"
     variable: "BROTLIENC_LIBRARY"
     description: "Path to a library."
@@ -8194,12 +6505,12 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:74 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     checks:
       - "Looking for C++ include filesystem"
     directories:
-      source: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Ki5I45"
-      binary: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Ki5I45"
+      source: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-NDVY1K"
+      binary: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-NDVY1K"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -8213,15 +6524,15 @@ events:
       variable: "_CXX_FILESYSTEM_HAVE_HEADER"
       cached: true
       stdout: |
-        Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Ki5I45'
+        Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-NDVY1K'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_02e62/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_02e62.dir/build.make CMakeFiles/cmTC_02e62.dir/build
-        Building CXX object CMakeFiles/cmTC_02e62.dir/CheckIncludeFile.cxx.o
-        /usr/bin/clang++   -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_02e62.dir/CheckIncludeFile.cxx.o -MF CMakeFiles/cmTC_02e62.dir/CheckIncludeFile.cxx.o.d -o CMakeFiles/cmTC_02e62.dir/CheckIncludeFile.cxx.o -c /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Ki5I45/CheckIncludeFile.cxx
-        Linking CXX executable cmTC_02e62
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_02e62.dir/link.txt --verbose=1
-        /usr/bin/clang++  -arch arm64 CMakeFiles/cmTC_02e62.dir/CheckIncludeFile.cxx.o -o cmTC_02e62
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_972ca/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_972ca.dir/build.make CMakeFiles/cmTC_972ca.dir/build
+        Building CXX object CMakeFiles/cmTC_972ca.dir/CheckIncludeFile.cxx.o
+        /usr/bin/clang++   -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_972ca.dir/CheckIncludeFile.cxx.o -MF CMakeFiles/cmTC_972ca.dir/CheckIncludeFile.cxx.o.d -o CMakeFiles/cmTC_972ca.dir/CheckIncludeFile.cxx.o -c /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-NDVY1K/CheckIncludeFile.cxx
+        Linking CXX executable cmTC_972ca
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_972ca.dir/link.txt --verbose=1
+        /usr/bin/clang++  -arch arm64 CMakeFiles/cmTC_972ca.dir/CheckIncludeFile.cxx.o -o cmTC_972ca
         
       exitCode: 0
   -
@@ -8234,12 +6545,12 @@ events:
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
       - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
       - "/usr/local/lib/cmake/Drogon/DrogonConfig.cmake:74 (find_dependency)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     checks:
       - "Performing Test CXX_FILESYSTEM_NO_LINK_NEEDED"
     directories:
-      source: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Mq9WL1"
-      binary: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Mq9WL1"
+      source: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ymIJaU"
+      binary: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ymIJaU"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -8253,28 +6564,28 @@ events:
       variable: "CXX_FILESYSTEM_NO_LINK_NEEDED_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Mq9WL1'
+        Change Dir: '/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ymIJaU'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8b89f/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_8b89f.dir/build.make CMakeFiles/cmTC_8b89f.dir/build
-        Building CXX object CMakeFiles/cmTC_8b89f.dir/src.cxx.o
-        /usr/bin/clang++ -DCXX_FILESYSTEM_NO_LINK_NEEDED  -std=c++17 -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_8b89f.dir/src.cxx.o -MF CMakeFiles/cmTC_8b89f.dir/src.cxx.o.d -o CMakeFiles/cmTC_8b89f.dir/src.cxx.o -c /Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/CMakeScratch/TryCompile-Mq9WL1/src.cxx
-        Linking CXX executable cmTC_8b89f
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8b89f.dir/link.txt --verbose=1
-        /usr/bin/clang++  -std=c++17 -arch arm64 CMakeFiles/cmTC_8b89f.dir/src.cxx.o -o cmTC_8b89f
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0e4c8/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_0e4c8.dir/build.make CMakeFiles/cmTC_0e4c8.dir/build
+        Building CXX object CMakeFiles/cmTC_0e4c8.dir/src.cxx.o
+        /usr/bin/clang++ -DCXX_FILESYSTEM_NO_LINK_NEEDED  -std=c++17 -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_0e4c8.dir/src.cxx.o -MF CMakeFiles/cmTC_0e4c8.dir/src.cxx.o.d -o CMakeFiles/cmTC_0e4c8.dir/src.cxx.o -c /Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/CMakeScratch/TryCompile-ymIJaU/src.cxx
+        Linking CXX executable cmTC_0e4c8
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0e4c8.dir/link.txt --verbose=1
+        /usr/bin/clang++  -std=c++17 -arch arm64 CMakeFiles/cmTC_0e4c8.dir/src.cxx.o -o cmTC_0e4c8
         
       exitCode: 0
     runResult:
       variable: "CXX_FILESYSTEM_NO_LINK_NEEDED_EXITCODE"
       cached: true
       stdout: |
-        /Users/kjsegovi/Documents/MacChatBackend/build
+        /Users/kjsegovi/Documents/MacChatLMBackend/build
       stderr: |
       exitCode: 0
   -
     kind: "find_package-v1"
     backtrace:
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:17 (find_package)"
     name: "Drogon"
     configs:
       -
@@ -8313,35 +6624,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/DrogonConfig.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/DrogonConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/drogon-config.cmake"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/drogon-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/Drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib64/cps/Drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib64/cps/drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib64/cps/drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/Drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib/cps/Drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/lib/cps/drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/lib/cps/drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/Drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/share/cps/Drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/kjsegovi/Documents/MacChatBackend/build/CMakeFiles/pkgRedirects/share/cps/drogon.cps"
+        path: "/Users/kjsegovi/Documents/MacChatLMBackend/build/CMakeFiles/pkgRedirects/share/cps/drogon.cps"
         mode: "cps"
         reason: "no_exist"
       -

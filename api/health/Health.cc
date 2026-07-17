@@ -1,9 +1,9 @@
 #include "Health.h"
-#include "controllers/http_helper.h"
 #include "drogon/HttpRequest.h"
 #include "drogon/HttpResponse.h"
 #include "drogon/HttpTypes.h"
-#include "models/llm_calls.h"
+#include "core/models/llm_calls.h"
+#include <drogon/drogon.h>
 #include <drogon/utils/coroutine.h>
 #include <nlohmann/json.hpp>
 #include <utility>
@@ -11,6 +11,36 @@
 
 using json = nlohmann::json;
 using namespace drogon;
+
+Task<json> check_model_health_coro(const ModelConfig& model) {
+    json entry = {
+        {"model", model.name},
+    };
+
+    if (!model.enabled) {
+        entry["status"] = "disabled";
+        co_return entry;
+    }
+
+    auto client = HttpClient::newHttpClient(model.base_url, app().getLoop());
+    auto req = HttpRequest::newHttpRequest();
+    req->setMethod(Get);
+    req->setPath("/health");
+    apply_auth(req, model);
+
+    try {
+        auto resp = co_await client->sendRequestCoro(req, 10.0);
+        if (resp->getStatusCode() < 400) {
+            entry["status"] = "ok";
+        } else {
+            entry["status"] = "error";
+        }
+    } catch (const std::exception&) {
+        entry["status"] = "error";
+    }
+
+    co_return entry;
+}
 
 void Health::basicHealth(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback)
 {

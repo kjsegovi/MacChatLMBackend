@@ -1,0 +1,5 @@
+name	provider	base_url	model	auth	enabled	api_style	capabilities	reasoning	limits	routing	health	last_checked
+Gemma4	llamacpp	https://needtomakethis	gemma4	none	yes	responses	"{true, true, false, true}"	"{true, [""none"", ""low"", ""medium"", ""high""], ""none""}"	60000	"{none, 10}"	"""available"""	7/26/25
+ChatGPT5.6-Luna	OpenAI	https://api.openai.com/v1/responses	gpt-5.6-luna	OPENAI_API	yes	responses	"{true, true, true, true}"	"{true, [""none"", ""low"", ""medium"", ""high""], ""medium""}"	243000	"{none, 100}"	"""available"""	7/26/25
+ChatGPT5.6-Terra	OpenAI	https://api.openai.com/v1/responses	gpt-5.6-terra	OPENAI_API	yes	responses	"{true, true, true, true}"	"{true, [""none"", ""low"", ""medium"", ""high""], ""medium""}"	243000	"{none, 100}"	"""available"""	7/26/25
+ChatGPT5.6-Sol	OpenAI	https://api.openai.com/v1/responses	gpt-5.6-sol	OPENAI_API	yes	responses	"{true, true, true, true}"	"{true, [""none"", ""low"", ""medium"", ""high""], ""medium""}"	243000	"{none, 100}"	"""available"""	7/26/25

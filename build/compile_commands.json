@@ -1,38 +1,38 @@
 [
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/main.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/main.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/main.cc",
-  "output": "CMakeFiles/MacChatLM.dir/main.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/app/main.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/app/main.cc",
+  "output": "CMakeFiles/MacChatLM.dir/app/main.cc.o"
 },
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/models/llm_calls.cc",
-  "output": "CMakeFiles/MacChatLM.dir/models/llm_calls.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/api/health/Health.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/api/health/Health.cc",
+  "output": "CMakeFiles/MacChatLM.dir/api/health/Health.cc.o"
 },
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/controllers/Health.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/controllers/Health.cc",
-  "output": "CMakeFiles/MacChatLM.dir/controllers/Health.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/api/models/Models.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/api/models/Models.cc",
+  "output": "CMakeFiles/MacChatLM.dir/api/models/Models.cc.o"
 },
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/controllers/Chat.cc",
-  "output": "CMakeFiles/MacChatLM.dir/controllers/Chat.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/api/responses/ResponseController.cc",
+  "output": "CMakeFiles/MacChatLM.dir/api/responses/ResponseController.cc.o"
 },
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/controllers/openai_compat.cc",
-  "output": "CMakeFiles/MacChatLM.dir/controllers/openai_compat.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/core/models/llm_calls.cc",
+  "output": "CMakeFiles/MacChatLM.dir/core/models/llm_calls.cc.o"
 },
 {
-  "directory": "/Users/kjsegovi/Documents/MacChatBackend/build",
-  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -o CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o -c /Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc",
-  "file": "/Users/kjsegovi/Documents/MacChatBackend/controllers/http_helper.cc",
-  "output": "CMakeFiles/MacChatLM.dir/controllers/http_helper.cc.o"
+  "directory": "/Users/kjsegovi/Documents/MacChatLMBackend/build",
+  "command": "/usr/bin/clang++  -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o -c /Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc",
+  "file": "/Users/kjsegovi/Documents/MacChatLMBackend/db/temp_db_controller.cc",
+  "output": "CMakeFiles/MacChatLM.dir/db/temp_db_controller.cc.o"
 }
 ]

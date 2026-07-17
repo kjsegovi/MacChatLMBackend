@@ -4,7 +4,9 @@
 # compile CXX with /usr/bin/clang++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/Users/kjsegovi/Documents/MacChatBackend/. -I/Users/kjsegovi/Documents/MacChatBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include
+CXX_INCLUDES = -I/Users/kjsegovi/Documents/MacChatLMBackend -I/Users/kjsegovi/Documents/MacChatLMBackend/api -I/Users/kjsegovi/Documents/MacChatLMBackend/core -I/Users/kjsegovi/Documents/MacChatLMBackend/build/_deps/nlohmann_json-src/include -isystem /opt/homebrew/include
 
-CXX_FLAGS = -g -std=gnu++23
+CXX_FLAGSarm64 = -g -std=gnu++23 -arch arm64
+
+CXX_FLAGS = -g -std=gnu++23 -arch arm64
 
